@@ -4,7 +4,7 @@ let arr: string[]
 let found: { num: string, count: number }[] = []
 
 Bun.file("./input").text()
-  .then(d: string => {
+  .then((d: string) => {
     arr = d.trim().split("\n").sort()
     let i: number = 0
     found[0] = { num: arr[0] ?? "", count: 0 }
